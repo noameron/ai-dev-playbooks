@@ -125,6 +125,7 @@ Guard scripts for Claude Code's PreToolUse hook system:
 | File | Purpose |
 |------|---------|
 | `global-settings.json` | Sound notifications on Stop/Permission/Idle, status line, always thinking |
+| `local-settings.json` | Project-level permissions (allow/deny/ask) and hook wiring |
 
 ## Customization
 
